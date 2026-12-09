@@ -28,7 +28,7 @@ Organization `tooling-team`, project `trip-planner`, environment `development`.
    **Done when** `choreo intg integration deployment show <id>` reports it running.
 4. **Set the OpenWeatherMap key** (the user runs the export pair):
    `export CHOREO_INTG_OPENWEATHER_API_KEY=<your-api-key>`
-   `choreo intg integration configurable update <id> --env development --configurable openWeatherApiKey --secret-variable CHOREO_INTG_OPENWEATHER_API_KEY --wait`
+   `choreo intg integration configurable update <id> --env development --configurable tripplanner.weather_mcp.openWeatherApiKey --secret-variable CHOREO_INTG_OPENWEATHER_API_KEY --wait`
    **Done when** the deployment is running with the configurable set.
 5. **Bind the LLM provider.**
    `choreo am agent llm create trip-planner-agent --name LLM_PROVIDER --provider it-helpdesk-anthropic`
