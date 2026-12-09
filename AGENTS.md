@@ -41,7 +41,7 @@ Organization `tooling-team`, project `trip-planner`, environment `development`.
 
 ## Change
 
-This app runs on Choreo Cloud through the `choreo` CLI. A code change reaches it only by commit, push, then
-`build run` and deploy of each changed component: `choreo am agent build run <agent>` then `choreo am agent deploy
-<agent>` for the agent, `choreo intg integration build run <integration>` then `choreo intg integration deploy
-<integration> --build <build>` for an integration. A push alone deploys nothing.
+This app runs on Choreo Cloud. A change request is done when the change is live: commit and push it, then for each
+changed component run `build run` and deploy with the `choreo` CLI (`choreo am agent build run <agent>`, then
+`choreo am agent deploy <agent>`; `choreo intg integration build run <integration>`, then `choreo intg integration
+deploy <integration> --build <build>`), then check it: a chat for the agent. A push alone deploys nothing.
