@@ -38,3 +38,10 @@ Organization `tooling-team`, project `trip-planner`, environment `development`.
    **Done when** the agent's MCP bindings list `WEATHER_MCP`.
 7. **Deploy the agent again** so the bindings take effect.
    **Done when** `choreo am agent chat trip-planner-agent` answers a packing question with real weather.
+
+## Change
+
+This app runs on Choreo Cloud through the `choreo` CLI. A code change reaches it only by commit, push, then
+`build run` and deploy of each changed component: `choreo am agent build run <agent>` then `choreo am agent deploy
+<agent>` for the agent, `choreo intg integration build run <integration>` then `choreo intg integration deploy
+<integration> --build <build>` for an integration. A push alone deploys nothing.
